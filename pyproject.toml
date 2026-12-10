@@ -1,0 +1,17 @@
+[project]
+name = "horizontal-mouvement-detection"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Namu", email = "namulabre@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = []
+
+[project.scripts]
+horizontal-mouvement-detection = "horizontal_mouvement_detection:main"
+
+[build-system]
+requires = ["uv_build>=0.12.1,<0.13.0"]
+build-backend = "uv_build"
