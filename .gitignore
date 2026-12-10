@@ -11,3 +11,7 @@ wheels/
 
 # Jetbrains
 .idea
+
+# Dataset
+data/*.gz
+data/*.txt
